@@ -16,3 +16,8 @@
 ## APK d'Android (GitHub)
 1. Al repositori: pestanya Actions > «Build Android APK» > Run workflow.
 2. Quan acabi, baixa `100cims-apk` de l'apartat Artifacts, descomprimeix i instal·la `app-debug.apk` al mòbil (cal permetre fonts desconegudes).
+
+## Mapa
+Pestanya «Mapa»: cada cim és un cercle (verd = pujat). Toca'l per veure'n les dades i marcar-lo.
+El mapa de fons i les ubicacions exactes (OpenStreetMap) necessiten connexió la primera vegada; les ubicacions trobades es desen al mòbil.
+Els cercles discontinus són cims col·locats només al voltant de la seva comarca.
